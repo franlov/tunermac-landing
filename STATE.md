@@ -11,11 +11,12 @@
 - Email: info@tunermac.com — Zimbra Starter aprovisionando (León la crea y pasa clave DM).
 
 ## Pendientes
-- [ ] Checkout LS: sustituir COMPRAR_LS_URL en index.html (producto 19€ early-bird)
+- [ ] Checkout Stripe (LEÓN): Payment Links 19€/29€ — espera API key restringida de Fran; cablear COMPRAR_LS_URL (renombrar a COMPRAR_URL)
+- [x] Legal ES/EN: eula.html + privacidad.html (09-dic, 200 verificado)
+- [x] EN landing + hreflang recíproco
 - [ ] /TunerMac-demo.dmg — subir DMG demo
 - [ ] Vídeo 60s — quitar placeholder section #demo
-- [ ] eula.html + privacidad.html (enlazados en footer, no existen aún)
-- [ ] Review de León del HTML vs doc 06
+- [ ] FR/PT/PL cuando Fran dé luz; DE/IT el día del driver Si2168
 
 ## Convenciones
 - Todo en index.html, sin build. Cambios: editar → commit → push → en VPS
