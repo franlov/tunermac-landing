@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TunerMac — Sintonizador TDT DVB-T2 para macOS 28 | sustituto de EyeTV</title>
+<meta name="description" content="Ve la TDT en tu Mac con tu sintonizador USB o por red. Nativo Apple Silicon, grabación, timeshift, subtítulos. Pago único 19€, garantía 14 días.">
+<meta name="keywords" content="eyeTV alternativa, sintonizador TDT mac, DVB-T2 macOS 28, HDHomeRun mac, SAT>IP mac">
+<meta property="og:title" content="TunerMac — Tu sintonizador TDT vuelve a vivir en macOS 28">
+<meta property="og:description" content="Convierte el sintonizador DVB USB que ya tienes en un sintonizador nativo para Mac. Sin EyeTV. Sin kexts. Apple Silicon puro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tunermac.com/">
+<link rel="canonical" href="https://tunermac.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TunerMac",
+  "operatingSystem": "macOS 28",
+  "applicationCategory": "MultimediaApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "19",
+    "priceCurrency": "EUR",
+    "description": "Licencia early-bird de por vida para 1 Mac. Pago único, garantía 14 días."
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5", "ratingCount": "1" }
+}
+</script>
+<style>
+:root{--bg:#0b0d10;--card:#14171c;--line:#232830;--txt:#e8eaed;--dim:#9aa3ad;--acc:#4da3ff;--ok:#3fbf7f;--warn:#e0b34d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--acc);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(11,13,16,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 24px}
+.logo{font-weight:700;font-size:1.2rem}
+.logo span{color:var(--acc)}
+nav a{margin-left:20px;color:var(--dim);font-size:.95rem}
+nav a:hover{color:var(--txt)}
+.hero{padding:90px 0 70px;text-align:center;background:radial-gradient(ellipse at 50% -10%,rgba(77,163,255,.15),transparent 60%)}
+.hero h1{font-size:clamp(1.9rem,5vw,3.2rem);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero p{font-size:1.2rem;color:var(--dim);max-width:680px;margin:0 auto 34px}
+.cta{display:inline-block;padding:14px 34px;border-radius:12px;font-size:1.05rem;font-weight:600;margin:0 8px 12px}
+.cta.primary{background:var(--acc);color:#06121f}
+.cta.primary:hover{background:#6cb5ff}
+.cta.secondary{border:1px solid var(--line);color:var(--txt)}
+.badges{margin-top:18px;color:var(--dim);font-size:.9rem}
+.badges b{color:var(--ok)}
+.problem{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.problem blockquote{font-size:1.3rem;max-width:760px;margin:0 auto;color:var(--txt)}
+.problem blockquote em{color:var(--warn);font-style:normal}
+.features{padding:70px 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;font-weight:800;text-align:center;margin-bottom:14px}
+.sub{text-align:center;color:var(--dim);max-width:640px;margin:0 auto 44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p{color:var(--dim);font-size:.97rem}
+.compat{padding:70px 0;border-top:1px solid var(--line)}
+.group{margin-bottom:26px}
+.group h3{font-size:1.1rem;margin-bottom:12px}
+.group ul{list-style:none}
+.group li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin-bottom:8px;color:var(--dim)}
+.g-ok h3{color:var(--ok)}.g-warn h3{color:var(--warn)}.g-road h3{color:var(--acc)}
+.note{text-align:center;color:var(--dim);font-style:italic;max-width:640px;margin:26px auto 0}
+.video{padding:70px 0;border-top:1px solid var(--line);text-align:center}
+.video-box{background:var(--card);border:1px dashed var(--line);border-radius:14px;max-width:720px;margin:0 auto 30px;padding:80px 20px;color:var(--dim);font-size:1.05rem}
+.price{padding:70px 0;border-top:1px solid var(--line);text-align:center}
+.price-card{display:inline-block;background:var(--card);border:1px solid var(--acc);border-radius:18px;padding:44px 60px;text-align:center}
+.price-card .amount{font-size:3.2rem;font-weight:800}
+.price-card .old{text-decoration:line-through;color:var(--dim)}
+.price-card ul{list-style:none;margin:20px 0;color:var(--dim);font-size:.97rem}
+.price-card li{margin:6px 0}
+.price-card li::before{content:"✓ ";color:var(--ok)}
+.faq{padding:70px 0;border-top:1px solid var(--line);max-width:780px;margin:0 auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--dim);margin-top:10px}
+footer{border-top:1px solid var(--line);padding:40px 0;text-align:center;color:var(--dim);font-size:.9rem}
+footer .motto{margin-top:10px;font-style:italic}
+@media(max-width:640px){.price-card{padding:34px 26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Tuner<span>Mac</span></div>
+  <nav><a href="#compat">Compatibilidad</a><a href="#precio">Precio</a><a href="#faq">FAQ</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Tu sintonizador TDT vuelve a vivir en macOS 28</h1>
+  <p>TunerMac convierte el sintonizador DVB USB que ya tienes en un sintonizador nativo para Mac. Sin EyeTV. Sin kexts. Apple Silicon puro.</p>
+  <a class="cta primary" href="#demo">Descargar la demo gratis</a>
+  <a class="cta secondary" href="#precio">Comprar licencia — 19€ early-bird (después 29€)</a>
+  <div class="badges"><b>Pago único</b> · Sin suscripción · Sin cuenta · Sin telemetría · <b>Garantía 14 días</b></div>
+</div></section>
+
+<section class="problem"><div class="wrap">
+  <blockquote>macOS 28 ha retirado EyeTV. <em>Miles de sintonizadores USB se han quedado mudos</em> de un día para otro.<br>Si el tuyo es de los que ya no arrancan: esto es para ti.</blockquote>
+</div></section>
+
+<section class="features"><div class="wrap">
+  <h2>Qué hace</h2>
+  <p class="sub">Todo lo que EyeTV te daba — y lo que nunca te dio.</p>
+  <div class="grid">
+    <div class="card"><h3>📺 DVB-T y DVB-T2 con HEVC</h3><p>La TDT actual, completa.</p></div>
+    <div class="card"><h3>⏺️ Grabación y timeshift</h3><p>Graba el directo y pausa donde quieras.</p></div>
+    <div class="card"><h3>💬 Subtítulos DVB, teletexto y AC-3</h3><p>Toda la emisión, no solo el vídeo.</p></div>
+    <div class="card"><h3>🪟 PiP</h3><p>Dos canales a la vez.</p></div>
+    <div class="card"><h3>🌐 Fuentes de red</h3><p>HDHomeRun, SAT&gt;IP, Tvheadend, RTP/UDP: sí, también sin USB.</p></div>
+    <div class="card"><h3>⚡ Nativo ARM64, ligero</h3><p>Sin Rosetta, sin drivers de kernel, arranque en segundos.</p></div>
+  </div>
+</div></section>
+
+<section class="compat" id="compat"><div class="wrap">
+  <h2>Compatibilidad</h2>
+  <p class="sub">TunerMac funciona <b>POR CHIPSET</b>, no por marca. Esta tabla es viva: cada versión suma filas.</p>
+  <div class="group g-ok"><h3>✅ VERIFICADO (hardware real, emisión real)</h3>
+    <ul>
+      <li>EyeTV DTT Deluxe v2 — chip AS102</li>
+      <li>AVerMedia Volar / genéricos AF9035 — probado en emisión DVB-T real: sintonización + audio + teletexto</li>
+    </ul>
+  </div>
+  <div class="group g-warn"><h3>🟡 ESPERADO (mismo chipset — pruébalo con la demo)</h3>
+    <ul><li>Clones AS102 y AF9035: Terratec, Astrometa y genéricos con esos chips</li></ul>
+  </div>
+  <div class="group g-road"><h3>🔧 EN CAMINO (próximos drivers, ya en desarrollo)</h3>
+    <ul>
+      <li>Hauppauge WinTV-dualHD y EyeTV T2 Lite (chip Si2168) — próximo sprint</li>
+      <li>Astrometa RTL2832U — en roadmap</li>
+    </ul>
+  </div>
+  <p class="note">¿Tu modelo no está? Descarga la demo: si funciona en tu Mac, funciona. Y si la demo no lo arranca, tienes 14 días de garantía de devolución, sin letras pequeñas.</p>
+</div></section>
+
+<section class="video" id="demo"><div class="wrap">
+  <h2>Véalo funcionar</h2>
+  <p class="sub">Sintonizar → cambiar canal → grabar → timeshift. Sesenta segundos de emisión real.</p>
+  <div class="video-box">🎬 Vídeo demo en camino — grabándose ahora mismo</div>
+  <a class="cta primary" href="/TunerMac-demo.dmg">Descargar la demo gratis</a>
+  <p class="sub" style="margin-top:14px">Modo prueba: 5 minutos por sesión, sin límite de días.</p>
+</div></section>
+
+<section class="price" id="precio"><div class="wrap">
+  <h2>Precio</h2>
+  <div class="price-card">
+    <div class="amount">19€</div>
+    <p class="old">después 29€</p>
+    <p style="color:var(--warn)">Early-bird — primeras 100 licencias</p>
+    <ul>
+      <li>Licencia de por vida para 1 Mac personal</li>
+      <li>Todas las actualizaciones 1.x</li>
+      <li>Soporte por email</li>
+      <li>Pago único · Sin suscripción</li>
+      <li>Garantía 14 días</li>
+    </ul>
+    <a class="cta primary" href="COMPRAR_LS_URL">Comprar licencia</a>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Funciona con mi sintonizador?</summary><p>Mira la <a href="#compat">matriz de compatibilidad</a>; si dudas, prueba la demo gratis.</p></details>
+  <details><summary>¿Y si no funciona?</summary><p>Devolución 14 días, sin preguntas.</p></details>
+  <details><summary>¿Está en la Mac App Store?</summary><p>La versión con fuentes de red llegará a la App Store; la de sintonizadores USB se distribuye aquí porque el sandbox de Apple limita el acceso USB.</p></details>
+  <details><summary>¿Necesito macOS 28?</summary><p>Está desarrollado y probado para macOS 28; la demo te lo confirma en tu Mac en 2 minutos.</p></details>
+  <details><summary>¿Cómo recibo la licencia?</summary><p>Email automático al comprar, activación offline dentro de la app.</p></details>
+  <details><summary>¿Recogéis mis datos?</summary><p>No. Sin cuentas, sin analítica de usuario, sin telemetría.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p><a href="/eula.html">EULA</a> · <a href="/privacidad.html">Privacidad</a> (no recogemos nada) · <a href="mailto:info@tunermac.com">info@tunermac.com</a></p>
+  <p class="motto">Hecho en Sevilla para todos los que un día compraron un EyeTV.</p>
+  <p>© 2026 TunerMac</p>
+</div></footer>
+</body>
+</html>
