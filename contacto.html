@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TunerMac — Contacto</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+<style>
+:root{--bg:#0b0d10;--card:#14171c;--line:#232830;--txt:#e8eaed;--dim:#9aa3ad;--acc:#4da3ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.7}
+a{color:var(--acc)}
+.wrap{max-width:760px;margin:0 auto;padding:60px 24px}
+h1{font-size:1.8rem;margin-bottom:6px}
+h2{font-size:1.15rem;margin:28px 0 8px;color:var(--acc)}
+p,li{color:var(--dim);margin-bottom:10px}
+ul{padding-left:22px}
+.meta{color:var(--dim);font-size:.9rem;margin-bottom:30px}
+.top{display:inline-block;margin-bottom:24px}
+.foot{margin-top:34px;color:var(--dim);font-size:.9rem}
+
+form{margin-top:10px}
+label{display:block;margin:16px 0 4px;color:var(--txt);font-weight:600}
+input[type=text],input[type=email],textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;color:var(--txt);padding:10px 12px;font:inherit}
+input:focus,textarea:focus{outline:1px solid var(--acc)}
+.hp{position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden}
+.captcha{display:flex;align-items:center;gap:8px;margin:16px 0}
+.captcha input{width:90px}
+.btn{margin-top:18px;background:var(--acc);border:0;color:#08131c;font-weight:700;padding:12px 26px;border-radius:8px;cursor:pointer;font-size:1rem}
+.btn:hover{filter:brightness(1.15)}
+.ok{display:none;margin-top:16px;color:#4ade80}
+.err{display:none;margin-top:16px;color:#f87171}
+.priv{font-size:.85rem;color:var(--dim);margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="top" href="/">← tunermac.com</a>
+<h1>Contacto</h1>
+<p class="meta">Soporte, licencias y dudas sobre TunerMac</p>
+<form id="cform" novalidate>
+<label for="nombre">Nombre</label>
+<input type="text" id="nombre" name="nombre" required maxlength="120">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required maxlength="160">
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje" name="mensaje" rows="6" required maxlength="4000"></textarea>
+<label class="hp" for="website">Website (dejar vacío)
+<input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></label>
+<div class="captcha"><label for="cap" style="margin:0">Verificación: <span id="q">…</span> =</label><input type="text" id="cap" inputmode="numeric" required autocomplete="off"></div>
+<button class="btn" type="submit">Enviar</button>
+<p class="ok" id="ok">✅ Se abrió tu aplicación de correo con el mensaje preparado. Si no se abre, escribe a <a href="mailto:info@tunermac.com">info@tunermac.com</a>.</p>
+<p class="err" id="err"></p>
+<p class="priv">Tu email se usa solo para responderte (ver <a href="/privacidad.html">privacidad</a>).</p>
+</form>
+</div>
+<script>
+(function(){
+var t0=Date.now(),a=1+Math.floor(Math.random()*9),b=1+Math.floor(Math.random()*9);
+document.getElementById("q").textContent=a+" + "+b;
+var f=document.getElementById("cform"),err=document.getElementById("err");
+f.addEventListener("submit",function(ev){
+ev.preventDefault();err.style.display="none";
+if(f.website.value!==""){return}
+if(Date.now()-t0<4000){err.textContent="Espera unos segundos antes de enviar.";err.style.display="block";return}
+if(Number(document.getElementById("cap").value.trim())!==a+b){err.textContent="Verificación incorrecta.";err.style.display="block";return}
+if(!f.nombre.value.trim()||!f.email.value.trim()||!f.mensaje.value.trim()){err.textContent="Rellena nombre, email y mensaje.";err.style.display="block";return}
+var body="Nombre: "+f.nombre.value.trim()+"
+Email: "+f.email.value.trim()+"
+
+"+f.mensaje.value.trim();
+window.location.href="mailto:info@tunermac.com?subject="+encodeURIComponent("[tunermac.com] Contacto de "+f.nombre.value.trim())+"&body="+encodeURIComponent(body);
+document.getElementById("ok").style.display="block";f.reset();
+});
+})();
+</script>
+<script src="/assets/cookie-banner.js" defer></script>
+</body>
+</html>
