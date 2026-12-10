@@ -7,10 +7,11 @@ Landing oficial de TunerMac (tunermac.com). Una sola página estática, sin buil
 - **Dominio**: tunermac.com + www → A/CNAME 31.220.85.215 (OVH DNS)
 - **SSL**: automático vía proxy de Coolify (Let's Encrypt)
 
-## Pendientes de cablear
-- `COMPRAR_LS_URL` en index.html → URL de checkout de Lemon Squeezy (producto 19€ early-bird)
-- `/TunerMac-demo.dmg` → subir el DMG demo cuando Fran lo genere con la demo limitada
-- Vídeo demo 60s → sustituir el placeholder del section `#demo`
+## Landing ES/EN
+- Español: `index.html`. Inglés: `en/index.html`.
+- Estilos e ilustraciones compartidos: `assets/`. Sin dependencias ni build.
+- Los enlaces de descarga y compra no se muestran mientras no estén listas la demo y la entrega de licencias. Este cambio no modifica Stripe ni sus enlaces de pago.
+- Para reabrir la compra: verificar el DMG publicado y una compra de prueba que entregue la licencia y permita activarla; entonces reactivar los botones en ambos idiomas.
 
-## Ediciones
-Todo el texto vive en index.html — copy v1 de León (doc 06 de la carpeta TunerMac-pendientes).
+## Previsualización local
+Desde la raíz: `python3 -m http.server 8000`; abre `http://localhost:8000/` y `http://localhost:8000/en/`.
