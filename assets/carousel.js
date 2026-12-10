@@ -15,3 +15,14 @@
     show(0);start();
   });
 })();
+(function(){
+  document.querySelectorAll('video[data-next]').forEach(function(v){
+    v.addEventListener('ended', function(){
+      var nx = v.getAttribute('data-next');
+      if(!nx) return;
+      v.removeAttribute('poster');
+      v.src = nx;
+      v.play().catch(function(){});
+    });
+  });
+})();
