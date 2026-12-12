@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de uso | TunerMac</title><meta name="description" content="Guía completa de TunerMac: instalar, sintonizar canales, ver la TDT, grabar, timeshift y conectar AirTunerMac en iPhone o iPad.">
+<link rel="canonical" href="https://tunermac.com/guia.html"><link rel="alternate" hreflang="es" href="https://tunermac.com/guia.html"><link rel="alternate" hreflang="en" href="https://tunermac.com/en/guide.html"><link rel="alternate" hreflang="x-default" href="https://tunermac.com/en/guide.html">
+<link rel="icon" href="assets/tunermac-logo.png" type="image/png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png"><link rel="stylesheet" href="assets/tunermac.css">
+</head><body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header><div class="wrap bar"><a class="brand" href="./index.html"><img src="assets/tunermac-logo.png" alt="TunerMac" width="34" height="34">TunerMac</a><nav><a href="./index.html#compat">Compatibilidad</a><a href="./index.html#features">Funciones</a><a href="./index.html#demo">Disponibilidad</a><a href="guia.html">Guía</a><a class="lang" href="en/guide.html" lang="en" hreflang="en">English</a></nav></div></header>
+<main id="main">
+<section class="section"><div class="wrap">
+<p class="eyebrow">Guía de uso</p>
+<h1>De cero a ver la TDT en tu Mac y en el iPhone.</h1>
+<p class="intro">Todo el recorrido: instalar TunerMac, conectar el sintonizador, buscar canales, ver la tele, grabar y emparejar la app AirTunerMac en iPhone o iPad.</p>
+<div class="actions"><a class="button primary" href="#instalar">Empezar</a><a class="button secondary" href="./index.html#demo">Descargar la demo</a></div>
+</div></section>
+
+<section class="section" id="requisitos"><div class="wrap">
+<h2>Antes de empezar</h2>
+<ul>
+<li><strong>Mac con Apple Silicon</strong> y macOS 14 o posterior.</li>
+<li><strong>Sintonizador USB compatible</strong> (EyeTV, AVerMedia, etc.) o una fuente de red: HDHomeRun, Tvheadend, SAT&gt;IP, RTSP/UDP.</li>
+<li><strong>Antena</strong> conectada al sintonizador para la TDT terrestre.</li>
+<li>Para la app móvil: <strong>iPhone o iPad</strong> con iOS 17 o posterior y el <strong>mismo Wi-Fi</strong> que el Mac.</li>
+</ul>
+<p>La app móvil no recibe la TDT por sí sola: tuner y antena están en el Mac. El Mac sintoniza y AirTunerMac reproduce por la red local.</p>
+</div></section>
+
+<section class="section" id="instalar"><div class="wrap">
+<h2>1. Instalar TunerMac</h2>
+<ol>
+<li>Descarga <a href="/TunerMac-demo.dmg">TunerMac-demo.dmg</a> desde la web.</li>
+<li>Abre el DMG y arrastra <strong>TunerMac</strong> a la carpeta <strong>Aplicaciones</strong>.</li>
+<li>Ábrela. Está firmada y notarizada por Apple; no hace falta hacer clic derecho ni desactivar Gatekeeper.</li>
+<li>La primera vez arranca la <strong>prueba completa de 14 días</strong>. Puedes activar la licencia en <strong>Dispositivo → Licencia</strong> con la clave que llega por email.</li>
+</ol>
+</div></section>
+
+<section class="section" id="canales"><div class="wrap">
+<h2>2. Sintonizador y canales</h2>
+<ol>
+<li>Conecta el sintonizador USB y la antena.</li>
+<li>Abre <strong>Dispositivo</strong> y pulsa <strong>Detectar USB</strong>.</li>
+<li>Pulsa <strong>Buscar canales…</strong> y elige la banda (en España, <em>TDT Europa / España</em>).</li>
+<li>Al terminar tendrás la lista y la guía EPG. Puedes ordenar, renombrar, marcar favoritos y arrastrar para cambiar el dial.</li>
+</ol>
+<p>Si usas una fuente de red, abre <strong>Dispositivo → Avanzado</strong> y pega la URL (HDHomeRun, Tvheadend, SAT&gt;IP, RTSP/UDP).</p>
+</div></section>
+
+<section class="section" id="ver"><div class="wrap">
+<h2>3. Ver la tele en el Mac</h2>
+<h3>Canales, favoritos y recientes</h3>
+<p>En <strong>Todos los canales</strong> tienes buscador, filtros TV/Radio, favoritos con la estrella y una barra superior con <strong>Favoritos</strong> y <strong>Recientes</strong> para cambiar en un clic.</p>
+<h3>Guía EPG</h3>
+<p>La guía muestra los programas de los canales sintonizados. Por defecto no aparecen los ya terminados; activa <strong>Mostrar pasados</strong> si quieres consultarlos. La vista de parrilla tiene scroll horizontal y vertical.</p>
+<h3>Timeshift, PiP y grabación</h3>
+<ul>
+<li><strong>Timeshift</strong>: pausa, retrocede 15 s o vuelve al directo.</li>
+<li><strong>PiP</strong>: mantén el directo en una ventana pequeña mientras usas el Mac.</li>
+<li><strong>Grabar</strong>: graba el canal actual; al terminar se guarda en MP4 y aparece en <strong>Grabaciones</strong>.</li>
+<li><strong>Capturas</strong>: guarda un fotograma en PNG.</li>
+</ul>
+</div></section>
+
+<section class="section" id="airtunermac"><div class="wrap">
+<h2>4. Conectar AirTunerMac (iPhone/iPad)</h2>
+<h3>En el Mac</h3>
+<ol>
+<li>Abre <strong>Dispositivo → Conexión con AirTunerMac</strong>.</li>
+<li>Activa <strong>Compartir con AirTunerMac</strong>.</li>
+<li>Verás el <strong>servidor</strong> (<code>http://IP-del-Mac:8555</code>) y un <strong>código de 6 dígitos</strong>.</li>
+<li>El código caduca a los 5 minutos y admite 10 intentos. Puedes generar uno nuevo con <strong>Nuevo código</strong>.</li>
+</ol>
+<h3>En el iPhone o iPad</h3>
+<ol>
+<li>Instala <strong>AirTunerMac</strong> y abre la app en el mismo Wi-Fi.</li>
+<li>En <strong>Conexión</strong> elige el Mac detectado por Bonjour. Si no aparece, escribe la IP y el puerto <strong>8555</strong>.</li>
+<li>Escribe el <strong>código de 6 dígitos</strong> del Mac. Solo se empareja una vez.</li>
+<li>Elige un canal en <strong>Canales</strong> o en la <strong>Guía EPG</strong> y se verá en el iPhone y en el Mac.</li>
+</ol>
+<p>En la app puedes cambiar el idioma, el tema (Sólido o Cristal), la calidad (Original, 720p o 480p), usar el zapping, la guía, las grabaciones y el botón Grabar.</p>
+</div></section>
+
+<section class="section" id="licencia"><div class="wrap">
+<h2>5. Prueba y licencia</h2>
+<p>La prueba es de <strong>14 días completos por Mac</strong>, incluido el streaming a AirTunerMac. Al terminar necesitas una licencia del Mac para ver TV, grabar y compartir. Tus grabaciones existentes se conservan.</p>
+<ol>
+<li>Compra desde la web con Stripe.</li>
+<li>Recibirás una clave <code>TMAC-XXXX-XXXX-XXXX-XXXX</code> por email.</li>
+<li>En TunerMac: <strong>Dispositivo → Licencia</strong>, pega la clave y pulsa <strong>Activar</strong>.</li>
+<li>La licencia queda ligada a ese Mac. Si cambias de Mac, escribe a <a href="mailto:info@tunermac.com">info@tunermac.com</a>.</li>
+</ol>
+</div></section>
+
+<section class="section" id="problemas"><div class="wrap">
+<h2>6. Problemas frecuentes</h2>
+<div class="faq-list">
+<details><summary>No aparecen canales</summary><p>Comprueba antena y sintonizador, pulsa <strong>Detectar USB</strong> y repite la búsqueda. Si usas red, revisa la URL y las credenciales.</p></details>
+<details><summary>El iPhone no encuentra el Mac</summary><p>Comprueba que ambos están en el mismo Wi-Fi, que <strong>Compartir con AirTunerMac</strong> está encendido y que el firewall del Mac no bloquea el puerto 8555.</p></details>
+<details><summary>El código no vale</summary><p>Caduca a los 5 minutos o tras 10 intentos. Pulsa <strong>Nuevo código</strong> y vuelve a escribirlo.</p></details>
+<details><summary>Se ve negro o no hay vídeo</summary><p>Espera unos segundos a que el Mac sintonice; prueba otro canal o baja la calidad a 720p. Revisa que el canal se vea en el Mac.</p></details>
+<details><summary>El Mac estaba dormido</summary><p>Al despertar, TunerMac libera y recupera el USB. Si el iPhone se queda esperando, vuelve a abrir la app o pulsa otro canal.</p></details>
+<details><summary>¿Puedo verlo fuera de casa?</summary><p>No por ahora: el streaming es HTTP en la red local. No expongas el puerto 8555 a internet.</p></details>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="offer"><div><p class="eyebrow">¿Todo listo?</p><h2>Vuelve a la web o descarga la app móvil.</h2><p>AirTunerMac necesita TunerMac en el Mac. La guía y la descarga están en tunermac.com.</p><div class="actions"><a class="button primary" href="./index.html#demo">Descargar TunerMac</a><a class="button secondary" href="mailto:info@tunermac.com">Soporte</a></div></div></div></div></section>
+</main>
+<footer class="wrap footer"><span>© 2026 TunerMac · Hecho en Sevilla</span><nav><a href="eula.html">Licencia</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a><a href="mailto:info@tunermac.com">info@tunermac.com</a></nav></footer>
+<script src="/assets/cookie-banner.js" defer></script>
+</body></html>
