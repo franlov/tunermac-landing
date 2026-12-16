@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto y soporte | TunerMac</title>
+<meta name="description" content="Contacta con TunerMac para sugerencias, preguntas, pagos y facturación o reportes de bugs.">
+<link rel="stylesheet" href="assets/tunermac.css?v=7">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+.contact-wrap{max-width:720px;margin:0 auto;padding:clamp(36px,6vw,72px) 20px 80px}
+.contact-card{background:linear-gradient(120deg,#142d5c,#0e2147);border:1px solid #305786;border-radius:16px;padding:clamp(22px,4vw,40px);margin-top:24px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-size:.9rem;font-weight:600;color:#e4edff}
+.field input,.field select,.field textarea{background:#0b142c;border:1px solid #305786;border-radius:10px;padding:11px 14px;color:#fff;font:inherit;width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--lime);border-color:var(--lime)}
+.field textarea{min-height:140px;resize:vertical}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cat-pills{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:18px}
+.cat-pill{border:1px solid #305786;background:#0b142c;color:#ccdaf2;border-radius:10px;padding:11px 12px;text-align:left;cursor:pointer;font:inherit;transition:.15s}
+.cat-pill strong{display:block;color:#fff;font-size:.95rem}
+.cat-pill span{font-size:.8rem;color:var(--muted)}
+.cat-pill.active{border-color:var(--lime);background:#122952;box-shadow:0 0 0 1px var(--lime)}
+.hp{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+.check-row{display:flex;align-items:flex-start;gap:10px;font-size:.875rem;color:#ccdaf2;margin:14px 0 20px}
+.check-row input{margin-top:4px;width:auto}
+.status-box{margin-top:16px;padding:12px 14px;border-radius:10px;font-size:.92rem;display:none}
+.status-box.ok{display:block;background:#0d3528;border:1px solid #2e9e6d;color:#d6ffeb}
+.status-box.err{display:block;background:#3a141d;border:1px solid #d14d68;color:#ffd6df}
+.bug-only{display:none}
+.bug-only.show{display:grid}
+@media(max-width:600px){.field-row,.cat-pills{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="./index.html"><img src="assets/tunermac-logo.png" alt="TunerMac" width="34" height="34">TunerMac</a><nav><a href="./index.html#compat">Compatibilidad</a><a href="./index.html#features">Funciones</a><a href="./index.html#demo">Disponibilidad</a><a href="guia.html">Guía</a><a href="contacto.html">Contacto</a><a class="nav-cta" href="./index.html#precio">Comprar</a><a class="lang" href="en/contact.html" lang="en" hreflang="en">English</a></nav></div></header>
+
+<main class="contact-wrap">
+  <p class="eyebrow">Contacto y soporte</p>
+  <h1>¿En qué podemos ayudarte?</h1>
+  <p style="color:var(--muted);margin-top:10px">Envíanos tus sugerencias, preguntas antes o después de comprar, consultas de pagos/facturación o reportes de bugs. Respondemos normalmente en 24–48 h laborables.</p>
+
+  <form class="contact-card" id="contact-form" novalidate>
+    <input type="hidden" name="category" id="category" value="pregunta">
+    <div class="hp" aria-hidden="true">
+      <label for="website">Website</label>
+      <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="field">
+      <label>Motivo de contacto</label>
+      <div class="cat-pills" role="group" aria-label="Motivo de contacto">
+        <button type="button" class="cat-pill active" data-cat="pregunta">
+          <strong>Preguntas de clientes</strong>
+          <span>Compatibilidad, instalación, sintonizadores</span>
+        </button>
+        <button type="button" class="cat-pill" data-cat="sugerencia">
+          <strong>Sugerencias</strong>
+          <span>Ideas, funciones nuevas y mejoras</span>
+        </button>
+        <button type="button" class="cat-pill" data-cat="pagos">
+          <strong>Pagos y facturación</strong>
+          <span>Licencias, facturas, cambio de Mac o devoluciones</span>
+        </button>
+        <button type="button" class="cat-pill" data-cat="bug">
+          <strong>Reporte de bug</strong>
+          <span>Fallos en TunerMac o AirTunerMac</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="name">Nombre (opcional)</label>
+        <input id="name" name="name" type="text" maxlength="120" placeholder="Tu nombre">
+      </div>
+      <div class="field">
+        <label for="email">Correo electrónico *</label>
+        <input id="email" name="email" type="email" required maxlength="254" placeholder="tu@correo.com">
+      </div>
+    </div>
+
+    <div class="field-row bug-only" id="bug-fields">
+      <div class="field">
+        <label for="device">Dispositivo y sistema</label>
+        <input id="device" name="device" type="text" maxlength="120" placeholder="Ej. MacBook Pro M3 / iPhone 16 Pro">
+      </div>
+      <div class="field">
+        <label for="app_version">Versión de la app</label>
+        <input id="app_version" name="app_version" type="text" maxlength="60" placeholder="Ej. TunerMac 1.3.19 / AirTunerMac 1.2.3">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="subject">Asunto *</label>
+      <input id="subject" name="subject" type="text" required maxlength="160" placeholder="Resumen breve de tu consulta">
+    </div>
+
+    <div class="field">
+      <label for="message">Mensaje *</label>
+      <textarea id="message" name="message" required minlength="10" maxlength="4000" placeholder="Cuéntanos los detalles (si es un bug, qué pasos hiciste y qué ocurrió; si es facturación, el email de compra)."></textarea>
+    </div>
+
+    <label class="check-row">
+      <input type="checkbox" id="privacy" required>
+      <span>He leído y acepto la <a href="privacidad.html">política de privacidad</a> para gestionar esta consulta.</span>
+    </label>
+
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGtswoVyreP7ffJQ" data-theme="dark" style="margin-bottom:18px"></div>
+
+    <div class="actions">
+      <button type="submit" class="button primary" id="submit-btn">Enviar mensaje</button>
+      <a class="button secondary" href="mailto:info@tunermac.com">Escribir por correo</a>
+    </div>
+
+    <div id="status" class="status-box" role="status" aria-live="polite"></div>
+  </form>
+</main>
+
+<footer class="wrap footer"><span>© 2026 TunerMac</span><nav><a href="eula.html">Licencia</a><a href="privacidad.html">Privacidad</a><a href="aviso-legal.html">Aviso legal</a><a href="cookies.html">Cookies</a><a href="contacto.html">Contacto</a><a href="mailto:info@tunermac.com">info@tunermac.com</a></nav></footer>
+<p class="trademark-note">Apple, Mac, Apple Silicon, macOS, iPhone, iPad y App Store son marcas registradas de Apple Inc. EyeTV y Elgato son marcas registradas de sus respectivos titulares (Geniatech / Corsair). AVerMedia y AVerTV son marcas registradas de AVerMedia Technologies, Inc. Hauppauge, WinTV, TerraTec, MyGica, Astrometa y HDHomeRun son marcas registradas de sus respectivos propietarios. TunerMac es un software independiente sin afiliación, patrocinio ni respaldo de dichas marcas.</p>
+
+<script>
+const pills = document.querySelectorAll('.cat-pill');
+const catInput = document.getElementById('category');
+const bugFields = document.getElementById('bug-fields');
+function selectCategory(category) {
+  const selected = [...pills].find(p => p.dataset.cat === category) || pills[0];
+  pills.forEach(p => {
+    const active = p === selected;
+    p.classList.toggle('active', active);
+    p.setAttribute('aria-pressed', String(active));
+  });
+  catInput.value = selected.dataset.cat;
+  bugFields.classList.toggle('show', selected.dataset.cat === 'bug');
+}
+pills.forEach(p => p.addEventListener('click', () => selectCategory(p.dataset.cat)));
+const contactParams = new URLSearchParams(location.search);
+selectCategory(contactParams.get('category'));
+if (contactParams.get('topic') === 'tuner') {
+  document.getElementById('subject').value = catInput.value === 'bug'
+    ? 'Problema con mi sintonizador' : 'Compatibilidad de mi sintonizador';
+  document.getElementById('message').placeholder = 'Indica la marca y el modelo exactos de tu sintonizador, tu Mac y la versión de la app. ¿Qué has probado y qué ocurre? También puedes contarnos que te funciona bien.';
+}
+
+const form = document.getElementById('contact-form');
+const btn = document.getElementById('submit-btn');
+const statusBox = document.getElementById('status');
+
+function showStatus(ok, text) {
+  statusBox.className = 'status-box ' + (ok ? 'ok' : 'err');
+  statusBox.textContent = text;
+}
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (!form.reportValidity()) return;
+  const tokenEl = form.querySelector('input[name="cf-turnstile-response"]');
+  const turnstileToken = tokenEl ? tokenEl.value : '';
+  if (!turnstileToken) {
+    showStatus(false, 'Completa la verificación antibots antes de enviar.');
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = 'Enviando…';
+  statusBox.className = 'status-box';
+  try {
+    const res = await fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        category: catInput.value,
+        name: form.elements.namedItem('name').value.trim(),
+        email: form.elements.namedItem('email').value.trim(),
+        subject: form.elements.namedItem('subject').value.trim(),
+        message: form.elements.namedItem('message').value.trim(),
+        device: form.elements.namedItem('device').value.trim(),
+        app_version: form.elements.namedItem('app_version').value.trim(),
+        website: form.elements.namedItem('website').value,
+        turnstile_token: turnstileToken
+      })
+    });
+    if (res.ok) {
+      form.reset();
+      selectCategory('pregunta');
+      if (window.turnstile) window.turnstile.reset();
+      showStatus(true, 'Mensaje enviado correctamente. Te responderemos a tu correo lo antes posible.');
+    } else if (res.status === 403) {
+      if (window.turnstile) window.turnstile.reset();
+      showStatus(false, 'La verificación antibots ha caducado o fallado. Inténtalo de nuevo.');
+    } else if (res.status === 429) {
+      showStatus(false, 'Has enviado demasiados mensajes seguidos. Espera un rato o escribe a info@tunermac.com.');
+    } else {
+      showStatus(false, 'Revisa que el correo sea válido y el mensaje tenga al menos 10 caracteres.');
+    }
+  } catch {
+    showStatus(false, 'No se pudo conectar con el servidor. Puedes escribir directamente a info@tunermac.com.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Enviar mensaje';
+  }
+});
+</script>
+<script src="assets/nav.js?v=4" defer></script>
+</body>
+</html>

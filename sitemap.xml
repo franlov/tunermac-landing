@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tunermac.com/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tunermac.com/en/"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tunermac.com/en/"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/guia.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/guia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/guide.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/en/guide.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/guia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/guide.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/eyetv-apple-silicon.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/eyetv-apple-silicon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/eyetv-apple-silicon.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/en/eyetv-apple-silicon.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/eyetv-apple-silicon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/eyetv-apple-silicon.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/air-video-mac.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/air-video-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/air-video-mac.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/en/air-video-mac.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/air-video-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/air-video-mac.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/contacto.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/contact.html"/>
+  </url>
+  <url>
+    <loc>https://tunermac.com/en/contact.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tunermac.com/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tunermac.com/en/contact.html"/>
+  </url>
+</urlset>

@@ -1,0 +1,81 @@
+/* Lightbox para capturas: se abre sobre la página, sin salir de ella. */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 4vmin;
+  background: rgba(3, 7, 15, 0.94);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.lightbox.is-open { display: flex; }
+.lightbox figure {
+  margin: 0;
+  max-width: 92vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.lightbox img {
+  display: block;
+  max-width: 92vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  background: #000;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65);
+}
+.lightbox figcaption {
+  color: #e8eefc;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  max-width: 70ch;
+  opacity: 0.85;
+}
+.lightbox button {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(12, 20, 36, 0.72);
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.lightbox button:hover,
+.lightbox button:focus-visible { background: rgba(49, 92, 235, 0.9); outline: none; }
+.lightbox-close { top: 18px; right: 18px; font-size: 24px; }
+.lightbox-prev { left: 18px; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 18px; top: 50%; transform: translateY(-50%); }
+.lightbox button[hidden] { display: none; }
+
+/* Pistas visuales de que las capturas se pueden ampliar. */
+.screen.carousel img,
+.air-gallery a img { cursor: zoom-in; }
+
+@media (max-width: 640px) {
+  .lightbox { padding: 12px; }
+  .lightbox img { max-width: 96vw; max-height: 76vh; border-radius: 10px; }
+  .lightbox button { width: 42px; height: 42px; }
+  .lightbox-prev { left: 8px; }
+  .lightbox-next { right: 8px; }
+  .lightbox-close { top: 8px; right: 8px; }
+  .lightbox figcaption { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lightbox { transition: none; }
+}
